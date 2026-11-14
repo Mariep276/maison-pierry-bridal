@@ -1,8 +1,3 @@
-/* =========================================================
-   MAISON PIERRY BRIDAL
-   COMPLETE CLEAN LUXURY STYLESHEET
-   ========================================================= */
-
 
 /* =========================================================
    1. RESET + GLOBAL
@@ -21,11 +16,11 @@ html {
 body {
     background: linear-gradient(
         to bottom,
-        #f8f2ea,
-        #efe3d4
+        #f7ecd4,
+        #eed9b0
     );
 
-    color: #5d5853;
+    color: #5d5342;
 
     font-family:
         Georgia,
@@ -80,7 +75,7 @@ select {
 h1,
 h2,
 h3 {
-    color: #4b4743;
+    color: #8a6a2f;
 
     font-weight: 400;
     line-height: 1.25;
@@ -157,9 +152,10 @@ h2 {
 
     flex-shrink: 0;
 
-    background-color: #fffdf9;
+    background-color: #fbf3df;
 
     border: 2px solid #caa45c;
+    border-radius: 50%;
 
     box-shadow:
         0 8px 25px rgba(87, 66, 37, 0.10),
@@ -334,7 +330,7 @@ h2 {
 
     margin: 15px auto;
 
-    background: #fffdf9;
+    background: #fbf3df;
 
     border: 1px solid #caa45c;
     border-radius: 50%;
@@ -397,7 +393,11 @@ h2 {
 
     overflow: hidden;
 
-    background: #fffaf1;
+    background: linear-gradient(
+        135deg,
+        #f2e2ba,
+        #e8d09a
+    );
 
     border: 1px solid #c9a45f;
 
@@ -433,8 +433,9 @@ h2 {
 }
 
 
+
 /* =========================================================
-   8. BUTTONS
+   8. BUTTONS — now gold
    ========================================================= */
 
 .primary-button,
@@ -459,25 +460,35 @@ h2 {
 }
 
 .primary-button {
-    border: 1px solid #817970;
+    border: 1px solid #a8864d;
 
-    background-color: #817970;
+    background: linear-gradient(
+        135deg,
+        #d9b968,
+        #b8934a
+    );
 
-    color: #ffffff;
+    color: #3e2c10;
 
     box-shadow:
-        0 7px 18px rgba(74, 67, 61, 0.12);
+        0 7px 18px rgba(122, 90, 30, 0.25);
 }
 
 .primary-button:hover {
-    border-color: #a8864d;
+    border-color: #8a6a2f;
 
-    background-color: #a8864d;
+    background: linear-gradient(
+        135deg,
+        #c9a24f,
+        #a8843c
+    );
+
+    color: #2e2008;
 
     transform: translateY(-2px);
 
     box-shadow:
-        0 11px 24px rgba(74, 67, 61, 0.17);
+        0 11px 24px rgba(122, 90, 30, 0.30);
 }
 
 .secondary-button {
@@ -485,31 +496,31 @@ h2 {
 
     background-color: transparent;
 
-    color: #706a64;
+    color: #8a6a2f;
 }
 
 .secondary-button:hover {
     background-color: #b99a5d;
 
-    color: #ffffff;
+    color: #3e2c10;
 
     transform: translateY(-2px);
 }
 
 .light-button {
-    border: 1px solid #ffffff;
+    border: 1px solid #caa45c;
 
-    background-color: #ffffff;
+    background-color: #f7ecd2;
 
-    color: #645f59;
+    color: #7a5c22;
 }
 
 .light-button:hover {
     border-color: #a8864d;
 
-    background-color: #a8864d;
+    background-color: #caa45c;
 
-    color: #ffffff;
+    color: #3e2c10;
 
     transform: translateY(-2px);
 }
@@ -550,7 +561,7 @@ h2 {
 
     margin: 0 auto;
 
-    color: #665e54;
+    color: #6b5b41;
 
     font-size: 17px;
 }
@@ -567,10 +578,10 @@ h2 {
 
     background: linear-gradient(
         135deg,
-        #fbfaf7 0%,
-        #f6f0e2 30%,
-        #efe2c7 70%,
-        #e7d0a8 100%
+        #f8ecd0 0%,
+        #f3dfae 30%,
+        #ecd3a0 70%,
+        #e2c184 100%
     );
 }
 
@@ -587,9 +598,13 @@ h2 {
 .gown-card {
     overflow: hidden;
 
-    background-color: #f7eeee;
+    background: linear-gradient(
+        to bottom,
+        #f6e8c8,
+        #eed9a8
+    );
 
-    border: 1px solid rgba(222, 192, 151, 0.55);
+    border: 1px solid rgba(202, 164, 92, 0.60);
 
     box-shadow:
         0 12px 32px rgba(75, 67, 59, 0.08);
@@ -611,6 +626,8 @@ h2 {
 
     object-fit: cover;
 
+    background-color: #e8d3a3;
+
     cursor: zoom-in;
 
     transition: transform 0.5s ease;
@@ -622,6 +639,8 @@ h2 {
 
 .gown-card-content {
     padding: 28px 24px 32px;
+
+    background-color: #F5E8D3;
 }
 
 .gown-card-content h3 {
@@ -631,7 +650,7 @@ h2 {
 }
 
 .gown-card-content p {
-    color: #77716b;
+    color: #77684e;
 
     font-size: 15px;
 }
@@ -681,7 +700,7 @@ h2 {
 .experience-content p:not(.section-eyebrow) {
     margin-bottom: 30px;
 
-    color: #655e55;
+    color: #6b5b41;
 
     font-size: 17px;
 }
@@ -691,7 +710,9 @@ h2 {
 
     padding: 24px;
 
-    background-color: #f4e3e3;
+    background-color: #f0ddb6;
+
+    border: 1px solid rgba(202, 164, 92, 0.45);
 
     box-shadow:
         0 16px 40px rgba(74, 67, 61, 0.11);
@@ -701,6 +722,8 @@ h2 {
     height: 600px;
 
     object-fit: cover;
+
+    background-color: #e8d3a3;
 
     cursor: zoom-in;
 
@@ -719,7 +742,11 @@ h2 {
 .discover-section {
     padding: 105px 0;
 
-    background-color: #f5f0e9;
+    background: linear-gradient(
+        135deg,
+        #f3e6c8,
+        #ecd9ae
+    );
 }
 
 .discover-grid {
@@ -735,9 +762,13 @@ h2 {
 
     text-align: center;
 
-    background-color: #fffdf9;
+    background: linear-gradient(
+        to bottom,
+        #f9efdb,
+        #f1e0b8
+    );
 
-    border: 1px solid #e4dbcf;
+    border: 2px solid #D4AF70;
 
     transition:
         transform 0.35s ease,
@@ -757,13 +788,15 @@ h2 {
 .discover-card h3 {
     margin-bottom: 18px;
 
+    color: #D4AF70;
+
     font-size: 24px;
 }
 
 .discover-card p {
     margin-bottom: 24px;
 
-    color: #746f69;
+    color: #77684e;
 
     font-size: 15px;
 }
@@ -773,7 +806,7 @@ h2 {
 
     padding-bottom: 5px;
 
-    color: #81786f;
+    color: #8a6a2f;
 
     font-size: 12px;
 
@@ -785,7 +818,7 @@ h2 {
 }
 
 .discover-card a:hover {
-    color: #b08c4f;
+    color: #a36f20;
 }
 
 
@@ -800,8 +833,8 @@ h2 {
 
     background: linear-gradient(
         135deg,
-        #ddd2c3,
-        #eee7dd
+        #ecd9ae,
+        #f4e7c8
     );
 }
 
@@ -814,7 +847,7 @@ h2 {
 
     margin: 0 auto 32px;
 
-    color: #625d57;
+    color: #6b5b41;
 
     font-size: 17px;
 }
@@ -825,7 +858,11 @@ h2 {
    ========================================================= */
 
 .site-footer {
-    background-color: #eee8df;
+    background: linear-gradient(
+        to bottom,
+        #e9d9b4,
+        #dfc795
+    );
 }
 
 .footer-container {
@@ -853,7 +890,7 @@ h2 {
 .footer-brand p {
     max-width: 360px;
 
-    color: #716b65;
+    color: #6b5b41;
 }
 
 .footer-column h3 {
@@ -867,7 +904,7 @@ h2 {
 
     margin-bottom: 10px;
 
-    color: #716b65;
+    color: #6b5b41;
 
     transition:
         color 0.3s ease,
@@ -887,20 +924,40 @@ h2 {
 
     border-top: 1px solid #d5bd8c;
 
-    color: #77716b;
+    color: #77684e;
 
     font-size: 14px;
 }
 
 
 /* =========================================================
-   15. COLLECTION PAGE — LONG GOWNS
+   15. COLLECTION PAGE — ALL THREE CATEGORIES
    ========================================================= */
+
+/* Shared rule for every collection category section.
+   Before this polish, only the long gowns had a rule —
+   the short dresses and signature sections had none. */
+
+.collection-category {
+    padding: 100px 0;
+}
 
 .long-gowns-section {
     padding: 100px 0;
 
     background-color: #ebd9bc;
+}
+
+.short-dresses-section {
+    padding: 100px 0;
+
+    background-color: #f0e0bd;
+}
+
+.signature-section {
+    padding: 100px 0;
+
+    background-color: #e6cf9e;
 }
 
 .collection-category-heading {
@@ -920,9 +977,13 @@ h2 {
 .collection-card {
     overflow: hidden;
 
-    background-color: #ffffff;
+    background: linear-gradient(
+        to bottom,
+        #f8ecd0,
+        #f0dcab
+    );
 
-    border: 1px solid rgba(202, 164, 92, 0.35);
+    border: 1px solid rgba(202, 164, 92, 0.55);
 
     box-shadow:
         0 14px 32px rgba(74, 67, 61, 0.08);
@@ -945,6 +1006,8 @@ h2 {
 
     object-fit: cover;
 
+    background-color: #e8d3a3;
+
     cursor: zoom-in;
 }
 
@@ -961,7 +1024,7 @@ h2 {
 }
 
 .collection-card-content p {
-    color: #746f69;
+    color: #77684e;
 
     font-size: 15px;
 }
@@ -980,6 +1043,8 @@ img[src$="gallery-banner.png"] {
     object-fit: cover;
 
     object-position: center;
+
+    background-color: #e8d3a3;
 }
 
 
@@ -1008,7 +1073,7 @@ img[src$="gallery-banner.png"] {
 .gallery-item {
     overflow: hidden;
 
-    background-color: #cdc8c8;
+    background-color: #e8d3a3;
 
     border: 1px solid rgba(202, 164, 92, 0.35);
 
@@ -1036,23 +1101,54 @@ img[src$="gallery-banner.png"] {
    18. VENUE HERO + BANNER
    ========================================================= */
 
+/*
+   Fix: the hero box used to be a fixed 500px tall with the
+   photo filling all of it, so the caption line underneath
+   the photo was cut off. Now the box grows to fit the
+   photo AND its caption, and the caption sits on
+   champagne with gold words.
+*/
+
 .venue-banner,
 .venue-hero {
     width: 100%;
 
-    height: 500px;
-
     overflow: hidden;
+
+    background: linear-gradient(
+        to bottom,
+        #ecd9ae,
+        #e2c184
+    );
 }
 
 .venue-banner img,
 .venue-hero-image {
     width: 100%;
-    height: 100%;
+    height: 500px;
+
+    display: block;
 
     object-fit: cover;
 
     object-position: center;
+}
+
+.venue-banner p,
+.venue-hero p {
+    padding: 26px 20px 30px;
+
+    text-align: center;
+
+    color: #8a6a2f;
+
+    font-size: 17px;
+
+    background: linear-gradient(
+        to bottom,
+        #f6e8c8,
+        #eed9a8
+    );
 }
 
 
@@ -1066,7 +1162,7 @@ img[src$="gallery-banner.png"] {
     background: linear-gradient(
         to bottom,
         hsl(33, 44%, 70%),
-        #efe6d8
+        #f0ddb6
     );
 }
 
@@ -1083,6 +1179,15 @@ img[src$="gallery-banner.png"] {
 
     overflow: hidden;
 
+    padding: 12px;
+
+    background-color: #f0ddb6;
+
+    border: 1px solid rgba(202, 164, 92, 0.45);
+
+    box-shadow:
+        0 12px 30px rgba(74, 67, 61, 0.09);
+
     cursor: pointer;
 }
 
@@ -1093,6 +1198,8 @@ img[src$="gallery-banner.png"] {
     display: block;
 
     object-fit: cover;
+
+    background-color: #e8d3a3;
 
     cursor: zoom-in;
 
@@ -1169,7 +1276,7 @@ img[src$="gallery-banner.png"] {
 }
 
 .gallery-lightbox-close:hover {
-    opacity: 0.75;
+    color: #e7c875;
 }
 
 
@@ -1182,7 +1289,11 @@ img[src$="gallery-banner.png"] {
 
     text-align: center;
 
-    background-color: #fffdf9;
+    background: linear-gradient(
+        135deg,
+        #f6e8c8,
+        #eed9a8
+    );
 }
 
 .appointment-page-intro h1 {
@@ -1192,7 +1303,7 @@ img[src$="gallery-banner.png"] {
 
     font-size: 52px;
 
-    color: #4b4743;
+    color: #8a6a2f;
 }
 
 .appointment-page-text {
@@ -1200,7 +1311,7 @@ img[src$="gallery-banner.png"] {
 
     margin: 0 auto;
 
-    color: #6f6963;
+    color: #6b5b41;
 
     font-size: 17px;
 }
@@ -1213,7 +1324,7 @@ img[src$="gallery-banner.png"] {
 .appointment-form-section {
     padding: 100px 0;
 
-    background-color: #efe5d8;
+    background-color: #efdcb2;
 }
 
 .appointment-form-container {
@@ -1237,7 +1348,7 @@ img[src$="gallery-banner.png"] {
 .appointment-form-intro p:not(.section-eyebrow) {
     max-width: 430px;
 
-    color: #6f6963;
+    color: #6b5b41;
 
     font-size: 16px;
 }
@@ -1256,9 +1367,9 @@ img[src$="gallery-banner.png"] {
 
     padding: 42px;
 
-    background-color: #fffdf9;
+    background-color: #fbf3df;
 
-    border: 1px solid rgba(185, 154, 93, 0.35);
+    border: 1px solid rgba(185, 154, 93, 0.50);
 
     box-shadow:
         0 18px 45px rgba(75, 67, 59, 0.10);
@@ -1277,7 +1388,7 @@ img[src$="gallery-banner.png"] {
 }
 
 .form-group label {
-    color: #5f5953;
+    color: #8a6a2f;
 
     font-size: 13px;
 
@@ -1293,11 +1404,11 @@ img[src$="gallery-banner.png"] {
 
     padding: 13px 14px;
 
-    border: 1px solid #d8cbbd;
+    border: 1px solid #d8c39a;
 
-    background-color: #fffdfa;
+    background-color: #fdf8ec;
 
-    color: #5d5853;
+    color: #5d5342;
 
     font-size: 15px;
 
@@ -1314,7 +1425,7 @@ img[src$="gallery-banner.png"] {
 .form-group textarea:focus {
     border-color: #b99a5d;
 
-    background-color: #ffffff;
+    background-color: #fffdf4;
 
     box-shadow:
         0 0 0 3px rgba(185, 154, 93, 0.10);
@@ -1328,7 +1439,7 @@ img[src$="gallery-banner.png"] {
 
 .form-group input::placeholder,
 .form-group textarea::placeholder {
-    color: #aaa39b;
+    color: #a08c66;
 }
 
 .form-submit-area {
@@ -1355,7 +1466,11 @@ img[src$="gallery-banner.png"] {
 
     text-align: center;
 
-    background-color: #fffdf9;
+    background: linear-gradient(
+        135deg,
+        #f3e6c8,
+        #ecd9ae
+    );
 }
 
 .appointment-note-section h2 {
@@ -1369,7 +1484,7 @@ img[src$="gallery-banner.png"] {
 
     margin: 0 auto;
 
-    color: #6f6963;
+    color: #6b5b41;
 
     font-size: 17px;
 }
@@ -1384,7 +1499,11 @@ img[src$="gallery-banner.png"] {
 
     text-align: center;
 
-    background: #eadfce;
+    background: linear-gradient(
+        135deg,
+        #f2e2ba,
+        #e8d09a
+    );
 }
 
 .contact-section {
@@ -1392,9 +1511,20 @@ img[src$="gallery-banner.png"] {
 
     background: linear-gradient(
         to bottom,
-        #f4ece2,
-        #eadfce
+        #f6e8c8,
+        #ecd9ae
     );
+}
+
+/*
+   The contact details and form used to sit in a narrow
+   column with a big empty space on the right. This keeps
+   the whole block centred, so the champagne frames it
+   evenly on wide screens.
+*/
+
+.contact-section .section-container {
+    max-width: 900px;
 }
 
 .contact-closing {
@@ -1402,7 +1532,11 @@ img[src$="gallery-banner.png"] {
 
     text-align: center;
 
-    background: #f7f1e8;
+    background: linear-gradient(
+        135deg,
+        #f4e7c8,
+        #ecd9ae
+    );
 }
 
 
@@ -1421,7 +1555,7 @@ img[src$="gallery-banner.png"] {
 .contact-social p {
     margin-bottom: 20px;
 
-    color: #746f69;
+    color: #77684e;
 }
 
 .social-icons {
@@ -1445,7 +1579,7 @@ img[src$="gallery-banner.png"] {
 
     border-radius: 50%;
 
-    background: #fffdf9;
+    background: #fbf3df;
 
     transition:
         background-color 0.3s ease,
@@ -1482,7 +1616,11 @@ img[src$="gallery-banner.png"] {
 
     overflow: hidden;
 
-    background-color: #efe5d8;
+    background: linear-gradient(
+        to bottom,
+        #ecd9ae,
+        #e2c184
+    );
 }
 
 .about-hero-image {
@@ -1493,6 +1631,8 @@ img[src$="gallery-banner.png"] {
     object-fit: cover;
 
     object-position: center 25%;
+
+    background-color: #e8d3a3;
 }
 
 
@@ -1505,7 +1645,11 @@ img[src$="gallery-banner.png"] {
 
     text-align: center;
 
-    background: #f4ece2;
+    background: linear-gradient(
+        135deg,
+        #f6e8c8,
+        #eed9a8
+    );
 }
 
 .about-story h1 {
@@ -1513,7 +1657,7 @@ img[src$="gallery-banner.png"] {
 
     margin: 0 auto;
 
-    color: #4b4743;
+    color: #8a6a2f;
 
     font-size: 52px;
 
@@ -1527,7 +1671,7 @@ img[src$="gallery-banner.png"] {
 
     margin: 0 auto 20px;
 
-    color: #6f6963;
+    color: #6b5b41;
 
     font-size: 17px;
 }
@@ -1540,7 +1684,7 @@ img[src$="gallery-banner.png"] {
 .about-philosophy {
     padding: 105px 0;
 
-    background: #efe5d8;
+    background: #efdcb2;
 }
 
 .about-philosophy-layout {
@@ -1558,7 +1702,7 @@ img[src$="gallery-banner.png"] {
 
     padding: 18px;
 
-    background: #f8f2e9;
+    background: #f0ddb6;
 
     border: 1px solid rgba(202, 164, 92, 0.35);
 
@@ -1589,7 +1733,7 @@ img[src$="gallery-banner.png"] {
 .about-philosophy-content p:not(.section-eyebrow) {
     margin-bottom: 24px;
 
-    color: #6d6761;
+    color: #6b5b41;
 
     font-size: 17px;
 }
@@ -1608,7 +1752,11 @@ img[src$="gallery-banner.png"] {
 
     text-align: center;
 
-    background: #f8f3ec;
+    background: linear-gradient(
+        to bottom,
+        #f8ecd0,
+        #f0dcab
+    );
 }
 
 .about-values h2 {
@@ -1630,9 +1778,13 @@ img[src$="gallery-banner.png"] {
 .about-value-card {
     padding: 40px 28px;
 
-    background: #fffdf9;
+    background: linear-gradient(
+        to bottom,
+        #f9efdb,
+        #f1e0b8
+    );
 
-    border: 1px solid rgba(202, 164, 92, 0.32);
+    border: 1px solid rgba(202, 164, 92, 0.50);
 
     box-shadow:
         0 12px 30px rgba(74, 67, 61, 0.07);
@@ -1659,7 +1811,7 @@ img[src$="gallery-banner.png"] {
 }
 
 .about-value-card p {
-    color: #746f69;
+    color: #77684e;
 
     font-size: 15px;
 }
@@ -1672,7 +1824,7 @@ img[src$="gallery-banner.png"] {
 .about-experience {
     padding: 105px 0;
 
-    background: #eadfce;
+    background: #e9d3a3;
 }
 
 .about-experience-layout {
@@ -1694,7 +1846,7 @@ img[src$="gallery-banner.png"] {
 .about-experience-content p:not(.section-eyebrow) {
     margin-bottom: 24px;
 
-    color: #6d6761;
+    color: #6b5b41;
 
     font-size: 17px;
 }
@@ -1708,7 +1860,7 @@ img[src$="gallery-banner.png"] {
 
     padding: 18px;
 
-    background: #f7efe5;
+    background: #f0ddb6;
 
     border: 1px solid rgba(202, 164, 92, 0.35);
 
@@ -1740,7 +1892,11 @@ img[src$="gallery-banner.png"] {
 
     text-align: center;
 
-    background: #f7f1e8;
+    background: linear-gradient(
+        135deg,
+        #f4e7c8,
+        #ecd9ae
+    );
 }
 
 .about-closing h2 {
@@ -1754,7 +1910,7 @@ img[src$="gallery-banner.png"] {
 
     margin: 0 auto 30px;
 
-    color: #6f6963;
+    color: #6b5b41;
 
     font-size: 17px;
 }
@@ -2047,8 +2203,8 @@ img[src$="gallery-banner.png"] {
         height: 470px;
     }
 
-    .venue-banner,
-    .venue-hero {
+    .venue-banner img,
+    .venue-hero-image {
         height: 400px;
     }
 
